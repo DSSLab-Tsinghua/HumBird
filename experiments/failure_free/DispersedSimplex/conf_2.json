@@ -1,5 +1,5 @@
 {
-  "maxBatchSize": 1000,
+  "maxBatchSize": 100,
   "maxTxSize": 128,
   "verbose": false,
   "evalMode": 1,
@@ -9,7 +9,7 @@
   "consensus": 5,
   "batchSize": 1,
   "simplex": {
-    "Delta": 50,
+    "Delta": 100,
     "numOfMal": 5,
     "largeDelta": 1000,
     "largeViewCount": 1,

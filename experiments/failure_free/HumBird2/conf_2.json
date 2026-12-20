@@ -1,5 +1,5 @@
 {
-  "maxBatchSize": 1000,
+  "maxBatchSize": 100,
   "maxTxSize": 128,
   "verbose": false,
   "evalMode": 1,
@@ -9,7 +9,7 @@
   "consensus": 4,
   "batchSize": 1,
   "humbird2": {
-    "Delta": 50,
+    "Delta": 100,
     "largeDelta": 1000,
     "largeSlotCount": 2,
     "syncPeriod": 10000,
