@@ -60,9 +60,9 @@ We recommend Go `1.19.4` to reproduce our experiments. Later versions may also w
         ```bash
         wget https://go.dev/dl/go1.19.4.linux-amd64.tar.gz
         ```
-    *   **Aliyun Mirror (for users in Mainland China):**
+    *   **Nanjing University Mirror (for users in Mainland China):**
         ```bash
-        wget https://mirrors.aliyun.com/golang/go1.19.4.linux-amd64.tar.gz
+        wget https://mirrors.nju.edu.cn/golang/go1.19.4.linux-amd64.tar.gz
         ```
 
 2.  **Extract the archive.**
@@ -70,7 +70,6 @@ We recommend Go `1.19.4` to reproduce our experiments. Later versions may also w
      ```bash
     # Replace [your directory] with your chosen location.
     tar -C [your directory] -xzf go1.19.4.linux-amd64.tar.gz
-
     ```
     Two examples:
 
